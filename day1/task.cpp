@@ -25,7 +25,7 @@ int main() {
 
         sorted.push_back({times, number});
     }
-    std::sort(sorted.rbegin(), sorted.rend());
+    std::sort(sorted.begin(), sorted.end());
     int final = 1;
     for(int i = 0; i < 3; i++){
         final *= sorted[i].second;
